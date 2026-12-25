@@ -1,4 +1,6 @@
 Making computers do things
+I am looking for 6months SDE intern or FTE opportunities, 
+I can work in backend , Mobile , Cloud or Devops
 
 ## reach:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gurnoor-singh-pannu-5a37a528a)
