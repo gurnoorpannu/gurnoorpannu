@@ -1,4 +1,5 @@
 Making computers do things <br>
+<br>
 I am looking for 6-month SDE intern or FTE opportunities <br>
 I can work in Backend, Mobile, Cloud or DevOps
 
